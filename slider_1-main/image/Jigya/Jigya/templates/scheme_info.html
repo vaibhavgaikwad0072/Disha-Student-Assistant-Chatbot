@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scheme Information</title>
+  <link rel="stylesheet" type="text/css" href="/static/styles1.css">
+</head>
+<body>
+<header>
+  <div class="nav-container">
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/schemes">Schemes</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+    <h1>Information about {{ scheme }}</h1>
+    <p>This is information about the specific scheme you clicked on:</p>
+    <ul>
+        <!-- Provide details about the scheme here -->
+        <li>{{ scheme }}</li>
+    </ul>
+    <a href="/index3.html?state={{ state }}&gender={{ gender }}">Back to list</a>
+</main>
+
+<footer>
+  <p>Copyright © 2024 Government Schemes Navigator</p>
+</footer>
+
+<script>
+  // Add JavaScript if needed
+</script>
+</body>
+</html>

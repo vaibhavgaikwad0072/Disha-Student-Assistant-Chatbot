@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Schemes</title>
+  <link rel="stylesheet" type="text/css" href="/static/styles1.css">
+</head>
+<body>
+<header>
+  <div class="nav-container">
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/schemes">Schemes</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1>Welcome to Government Scheme Navigator</h1>
+  <p>Here you can find information about government schemes for different states and genders in India.</p>
+  <form id="scheme-form" action="/get_schemes" method="post">
+    <label for="state">State:</label>
+    <select id="state" name="state">
+      <option value="Maharashtra">Maharashtra</option>
+      <option value="Andhra Pradesh">Andhra Pradesh</option>
+      <option value="Telangana">Telangana</option>
+      <option value="Uttar Pradesh">Uttar Pradesh</option>
+      <option value="Karnataka">Karnataka</option>
+    </select>
+    <br />
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+    </select>
+    <br />
+    <button type="submit">Submit</button>
+  </form>
+  <div id="schemes"></div>
+  <button id="help-button">Help</button>
+</main>
+<footer>
+  <p>Copyright © 2024 Government Scheme Navigator</p>
+</footer>
+
+<script>
+  document.getElementById("scheme-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    var state = document.getElementById("state").value;
+    var gender = document.getElementById("gender").value;
+
+    fetch("/get_schemes", {
+        method: "POST",
+        body: new URLSearchParams({ state: state, gender: gender }),
+        headers: {
+            "Content-Type": "application/x-www-form-urlencoded"
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        // Redirect to the new page with the selected state and gender as URL parameters
+        window.location.href = "/index3.html?state=" + encodeURIComponent(state) + "&gender=" + encodeURIComponent(gender);
+    })
+    .catch(error => {
+        console.error("Error:", error);
+    });
+});
+
+  // Event listener for the Help button
+  document.getElementById("help-button").addEventListener("click", function() {
+    // Open the Gradio app in a new browser tab
+    window.open("https://9474b90e6592dd756c.gradio.live", "_blank");
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Background color for the entire page */
+    margin: 0;
+    padding: 0;
+    background-image: url(./image/login.jpg);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 50px; /* Add margin to the top of the heading */
+}
+
+/* Navigation bar styles */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.5); /* Transparent black background color */
+    overflow: hidden;
+    position: fixed; /* Fixed position to stay at the top */
+    width: 100%; /* Full width */
+    z-index: 1000; /* Set a higher z-index to ensure it stays above other elements */
+    top: 0; /* Position the navbar at the top */
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: #fff;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: rgba(255, 255, 255, 0.3); /* Transparent white background color on hover */
+    color: #000; /* Change text color on hover */
+}
+
+/* Form styles */
+form {
+    max-width: 400px;
+    margin: 100px auto 0; /* Center the form vertically and move it higher on the page */
+    background-color: rgba(255, 255, 255, 0.8); /* Transparent white background color */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.5); /* Transparent white background color for input fields */
+}
+
+button[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}

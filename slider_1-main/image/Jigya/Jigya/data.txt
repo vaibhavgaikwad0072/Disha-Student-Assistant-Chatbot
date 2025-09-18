@@ -1,0 +1,23 @@
+schemes_data = {
+    "Maharashtra": {
+        "Male": ["Maharashtra Male Scheme 1 - Jalyukta Shivar Yojana", "Maharashtra Male Scheme 2 - Pradhan Mantri Awas Yojana"],
+        "Female": ["Maharashtra Female Scheme 1 - Mahila Shakti Kendra Scheme", "Maharashtra Female Scheme 2 - Tejaswini Scheme"]
+    },
+    "Andhra Pradesh": {
+        "Male": ["Andhra Pradesh Male Scheme 1 - Rythu Bharosa", "Andhra Pradesh Male Scheme 2 - Amma Vodi"],
+        "Female": ["Andhra Pradesh Female Scheme 1 - YSR Cheyutha", "Andhra Pradesh Female Scheme 2 - YSR Asara"]
+    },
+    "Telangana": {
+        "Male": ["Telangana Male Scheme 1 - Rythu Bandhu", "Telangana Male Scheme 2 - KCR Kit"],
+        "Female": ["Telangana Female Scheme 1 - KCR KIT Scheme", "Telangana Female Scheme 2 - Kalyana Lakshmi Pathakam"]
+    },
+    "Uttar Pradesh": {
+        "Male": ["Uttar Pradesh Male Scheme 1 - Kisan Samman Nidhi", "Uttar Pradesh Male Scheme 2 - Pradhan Mantri Awas Yojana"],
+        "Female": ["Uttar Pradesh Female Scheme 1 - Kanya Sumangala Yojana", "Uttar Pradesh Female Scheme 2 - Mahila Samarthya Yojana"]
+    },
+    "Karnataka": {
+        "Male": ["Karnataka Male Scheme 1 - Krishi Bhagya", "Karnataka Male Scheme 2 - Arivu"],
+        "Female": ["Karnataka Female Scheme 1 - Bhagyalakshmi Yojana", "Karnataka Female Scheme 2 - Vidya Siri"]
+    }
+    # Add more states and their schemes as needed
+}
